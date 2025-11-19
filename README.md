@@ -1,2 +1,2 @@
 # performance-optimization-pluralsight
-Exercises for Performance Optimization Course in Databricks 
+Hands-on exercises for Databricks Performance Optimization course on Pluralsight.
